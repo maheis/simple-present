@@ -50,10 +50,10 @@
 - [x] selektion zum verschieben nimmt immer aufgabe unter dem ding..
 - [x] subaufgaben in arbeit
 - [x] wenn eine aufgabe editiert wird, muss unten das neue aufgabenfeld entweder weg oder umfunktioniert werden um subtasks anzulegen
-- [ ] stundenerfassung suboptimal
-  - [?] pro tag!
+- [x] stundenerfassung suboptimal
+  - [x] pro tag!
   - [x] anzeige an der aufgabe
-  - [?] buchung manuell soll als manuell erfasst werden (als eintrag)
+  - [x] buchung manuell soll als manuell erfasst werden (als eintrag)
   - [x] buchung mit einheit m h
   - [x] manuelle buchungen auf 15m aufrunden
   - [?] stundenerfassung nur wenn die app läuft!
